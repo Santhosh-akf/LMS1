@@ -1,0 +1,5 @@
+{
+  "name": "LMS - Learning Management System",
+  "description": "A full-featured Learning Management System for students and teachers, built with React and Tailwind CSS. It supports course management, assignments, grading, and more with a clean, modern, and responsive interface.",
+  "requestFramePermissions": []
+}
